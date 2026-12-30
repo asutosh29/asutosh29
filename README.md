@@ -9,7 +9,3 @@
 <p align="center">
   <img src="assets/stack.svg" height="30" alt="TypeScript, React, Next.js, Python, FastAPI, PyTorch, Go, PostgreSQL, Docker">
 </p>
-
-<p align="center">
-  <a href="https://amxcodes.cc">amxcodes.cc</a> · <a href="https://x.com/amxcodes">X</a> · <a href="https://www.linkedin.com/in/asum6/">LinkedIn</a>
-</p>
