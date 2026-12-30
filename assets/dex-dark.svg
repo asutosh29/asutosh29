@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="86" viewBox="-5 0 420 86" role="img" aria-label="Dex: A shared link library with an AI agent">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="409" height="75" rx="10" fill="#10151d" stroke="#30363d"/>
+<rect x="16" y="16" width="44" height="44" rx="10" fill="#3d9be9" fill-opacity=".16"/>
+<path transform="translate(26 26)" d="M10 14a4 4 0 0 0 5.700 0l3-3A4 4 0 0 0 13 5.300l-1 1M14 10a4 4 0 0 0-5.700 0l-3 3A4 4 0 0 0 11 18.700l1-1" fill="none" stroke="#3d9be9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="76" y="34" font-size="16" font-weight="600" fill="#e6edf3">Dex</text>
+<text x="76" y="55" font-size="14" fill="#8b949e">A shared link library with an AI agent</text>
+</svg>

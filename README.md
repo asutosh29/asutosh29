@@ -1,12 +1,15 @@
-### Asutosh Maharana `AMX`
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="840" alt="Asutosh Maharana, developer at SDSLabs, IIT Roorkee"></picture>
+</p>
 
-Developer at SDSLabs, IIT Roorkee · [amxcodes.cc](https://amxcodes.cc) · [X](https://x.com/amxcodes) · [LinkedIn](https://www.linkedin.com/in/asum6/)
+<p align="center">
+  <a href="https://pe.amx.run.place"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pe-analyser-dark.svg"><img src="assets/pe-analyser-light.svg" width="420" alt="Pe Analyser: see where your UPI money goes, offline"></picture></a><a href="https://dex.amx.run.place"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dex-dark.svg"><img src="assets/dex-light.svg" width="420" alt="Dex: a shared link library with an AI agent"></picture></a><a href="https://github.com/asutosh29/progress-roadmap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/progress-roadmap-dark.svg"><img src="assets/progress-roadmap-light.svg" width="420" alt="Progress Roadmap: turns an Obsidian checklist into a map"></picture></a><a href="https://github.com/asutosh29/highlight-to-note"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlight-to-note-dark.svg"><img src="assets/highlight-to-note-light.svg" width="420" alt="Highlight to Note: sends PDF highlights to Obsidian"></picture></a>
+</p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="420" alt="Dinosaur game">
+<p align="center">
+  <img src="assets/stack.svg" height="30" alt="TypeScript, React, Next.js, Python, FastAPI, PyTorch, Go, PostgreSQL, Docker">
+</p>
 
-💸 [**Pe Analyser**](https://pe.amx.run.place) · see where your UPI money goes, offline<br>
-🔗 [**Dex**](https://dex.amx.run.place) · a shared link library with its own AI agent<br>
-🗺️ [**Progress Roadmap**](https://github.com/asutosh29/progress-roadmap) · turns an Obsidian checklist into a course map<br>
-🖍️ [**Highlight to Note**](https://github.com/asutosh29/highlight-to-note) · sends PDF highlights to your Obsidian notes
-
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,py,fastapi,pytorch,go,postgres,docker" height="28" alt="TypeScript, React, Next.js, Python, FastAPI, PyTorch, Go, PostgreSQL, Docker">
+<p align="center">
+  <a href="https://amxcodes.cc">amxcodes.cc</a> · <a href="https://x.com/amxcodes">X</a> · <a href="https://www.linkedin.com/in/asum6/">LinkedIn</a>
+</p>
