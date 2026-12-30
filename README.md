@@ -1,31 +1,15 @@
 # Asutosh Maharana _<small>aka</small>_ `AMX`
 
-
 ![deno](https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif)
 
-## Hi there 👋
+I'm a Mathematics and Computing student at IIT Roorkee and a developer at SDSLabs.
 
-I am a student from IIT Roorkee, carving my way into the Tech world!
+[Pe Analyser](https://pe.amx.run.place) reads your PhonePe or Google Pay statement and shows where the money went. The file is opened inside your browser and never uploaded, so it keeps working with the Wi-Fi off.
 
-- 🔭 I’m currently working on my Web developement skills
-- 🌱 I’m currently exploring AI Agent orchestration
-- ⚡ Fun fact: I am sub 20 on 3x3 speedcube
+[Dex](https://dex.amx.run.place) is a shared library for links. It has an AI agent that searches what's been saved, looks things up on the web and adds what it finds.
 
-## Skills
-1. C++
-2. Python (Flask and Fastapi)
-3. NodeJS and TS
-4. pytorch and Lightning AI
-5. Go (backend)
-6. Langgraph
+I also made two Obsidian plugins while reading OSTEP, an operating systems textbook. [Progress Roadmap](https://github.com/asutosh29/progress-roadmap) draws a checklist as a map of the course, and [Highlight to Note](https://github.com/asutosh29/highlight-to-note) copies PDF highlights into the right chapter's note with a link back to the line.
 
-## Worked in
-1. Nextjs and React
-2. ExpressJS
-3. golang mux
-4. slack-bolt (added langgraph agent to slack)
+I write about how these were built, and about shipping a 13 GB speech model, on [amxcodes.cc](https://amxcodes.cc/blog). I'm [@amxcodes](https://x.com/amxcodes) on X.
 
-## Engagements
-1. Developer at SDSLabs
-2. Music Producer at Audio Section
 ![Line](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
