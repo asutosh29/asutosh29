@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="820" alt="Asutosh Maharana, developer at SDSLabs, IIT Roorkee"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="820" alt="A dinosaur jumping over a cactus"></picture>
 </p>
 
 <p align="center">

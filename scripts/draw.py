@@ -1,8 +1,8 @@
 """Draws the images in assets/. Run from the repo root: python3 scripts/draw.py"""
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 THEMES = {
-    "dark": dict(bg="#10151d", line="#30363d", ink="#e6edf3", soft="#8b949e", faint="#262c36"),
-    "light": dict(bg="#f6f8fa", line="#d1d9e0", ink="#1f2328", soft="#59636e", faint="#dfe4ea"),
+    "dark": dict(bg="#10151d", line="#30363d", ink="#e6edf3", soft="#8b949e"),
+    "light": dict(bg="#f6f8fa", line="#d1d9e0", ink="#1f2328", soft="#59636e"),
 }
 BODY = """
            ########
@@ -43,31 +43,19 @@ def pixels(rows, size, top=0):
 
 
 def header(c):
-    s = 2.4
-    cloud = "M0 14h54M8 14v-5h9v-5h16v5h11v5"
-    ground = "".join(f"M{x} {y}h{w}" for x, y, w in [(40, 184, 9), (118, 189, 5), (205, 185, 12), (330, 190, 6), (402, 186, 9), (520, 189, 11), (611, 185, 5), (700, 190, 9), (790, 186, 7)])
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="-5 0 850 200" role="img" aria-label="Asutosh Maharana, developer at SDSLabs, IIT Roorkee">
+    # The cactus crosses in 3.4 s of a 5.2 s loop. The jump is a true parabola centred on the moment it passes.
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="108" viewBox="-5 0 850 108" role="img" aria-label="A dinosaur jumping over a cactus">
 <style>
-text{{font-family:{FONT}}}
-.jump{{animation:j 3.4s linear infinite}}.run{{animation:r 3.4s linear infinite}}.sky{{animation:s 26s linear infinite}}
-.a{{animation:l .26s steps(1) infinite}}.b{{animation:l .26s steps(1) -.13s infinite}}
-@keyframes j{{0%,35%,58%,100%{{transform:translateY(0)}}39%{{transform:translateY(-36px)}}43%{{transform:translateY(-55px)}}46.5%{{transform:translateY(-60px)}}50%{{transform:translateY(-55px)}}54%{{transform:translateY(-36px)}}}}
-@keyframes r{{from{{transform:translateX(850px)}}to{{transform:translateX(-50px)}}}}
-@keyframes s{{from{{transform:translateX(120px)}}to{{transform:translateX(-900px)}}}}
-@keyframes l{{0%{{opacity:1}}50%,100%{{opacity:0}}}}
-@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}.b{{opacity:0}}.run{{transform:translateX(640px)}}}}
+.jump{{animation:jump 5.2s infinite}}.cactus{{animation:run 5.2s linear infinite}}
+.a{{animation:step .26s steps(1) infinite}}.b{{animation:step .26s steps(1) -.13s infinite}}
+@keyframes jump{{0%,47.5%{{transform:none;animation-timing-function:cubic-bezier(.33,.67,.67,1)}}53.8%{{transform:translateY(-52px);animation-timing-function:cubic-bezier(.33,0,.67,.33)}}60.2%,100%{{transform:none}}}}
+@keyframes run{{from{{transform:translateX(850px)}}65.4%,to{{transform:translateX(-50px)}}}}
+@keyframes step{{0%{{opacity:1}}50%,to{{opacity:0}}}}
+@media(prefers-reduced-motion:reduce){{*{{animation:none!important}}.b{{opacity:0}}.cactus{{transform:translateX(640px)}}}}
 </style>
-<clipPath id="c"><rect x="1" y="1" width="838" height="198" rx="12"/></clipPath>
-<rect x=".5" y=".5" width="839" height="199" rx="12" fill="{c['bg']}" stroke="{c['line']}"/>
-<g clip-path="url(#c)">
-<g class="sky" fill="none" stroke="{c['faint']}" stroke-width="2"><path d="{cloud}" transform="translate(620 60)"/><path d="{cloud}" transform="translate(860 38)"/><path d="{cloud}" transform="translate(1180 66)"/></g>
-<path d="M0 176.500h840" stroke="{c['soft']}" stroke-width="1.500"/><path d="{ground}" stroke="{c['line']}" stroke-width="2"/>
-<g class="run"><path transform="translate(0 {177-12*3})" d="{pixels(CACTUS,3)}" fill="{c['soft']}"/></g>
-<g transform="translate(418 {178-21*s:.1f})"><g class="jump" fill="{c['ink']}"><path d="{pixels(BODY,s)}"/><path class="a" d="{pixels(LEGS[0],s,17)}"/><path class="b" d="{pixels(LEGS[1],s,17)}"/></g></g>
-</g>
-<text x="32" y="62" font-size="38" font-weight="700" fill="{c['ink']}">Asutosh Maharana</text>
-<text x="32" y="95" font-size="21" fill="{c['soft']}">Developer at SDSLabs, IIT Roorkee</text>
-<text x="808" y="58" font-size="20" text-anchor="end" fill="{c['soft']}" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">AMX</text>
+<path d="M0 103.500h840" stroke="{c['line']}" stroke-width="1.500"/>
+<path class="cactus" d="{pixels(CACTUS, 2.6, 28)}" fill="{c['soft']}"/>
+<g transform="translate(96 54)"><g class="jump" fill="{c['ink']}"><path d="{pixels(BODY, 2.4)}"/><path class="a" d="{pixels(LEGS[0], 2.4, 17)}"/><path class="b" d="{pixels(LEGS[1], 2.4, 17)}"/></g></g>
 </svg>"""
 
 

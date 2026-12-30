@@ -1,23 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="-5 0 850 200" role="img" aria-label="Asutosh Maharana, developer at SDSLabs, IIT Roorkee">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="108" viewBox="-5 0 850 108" role="img" aria-label="A dinosaur jumping over a cactus">
 <style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
-.jump{animation:j 3.4s linear infinite}.run{animation:r 3.4s linear infinite}.sky{animation:s 26s linear infinite}
-.a{animation:l .26s steps(1) infinite}.b{animation:l .26s steps(1) -.13s infinite}
-@keyframes j{0%,35%,58%,100%{transform:translateY(0)}39%{transform:translateY(-36px)}43%{transform:translateY(-55px)}46.5%{transform:translateY(-60px)}50%{transform:translateY(-55px)}54%{transform:translateY(-36px)}}
-@keyframes r{from{transform:translateX(850px)}to{transform:translateX(-50px)}}
-@keyframes s{from{transform:translateX(120px)}to{transform:translateX(-900px)}}
-@keyframes l{0%{opacity:1}50%,100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.b{opacity:0}.run{transform:translateX(640px)}}
+.jump{animation:jump 5.2s infinite}.cactus{animation:run 5.2s linear infinite}
+.a{animation:step .26s steps(1) infinite}.b{animation:step .26s steps(1) -.13s infinite}
+@keyframes jump{0%,47.5%{transform:none;animation-timing-function:cubic-bezier(.33,.67,.67,1)}53.8%{transform:translateY(-52px);animation-timing-function:cubic-bezier(.33,0,.67,.33)}60.2%,100%{transform:none}}
+@keyframes run{from{transform:translateX(850px)}65.4%,to{transform:translateX(-50px)}}
+@keyframes step{0%{opacity:1}50%,to{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.b{opacity:0}.cactus{transform:translateX(640px)}}
 </style>
-<clipPath id="c"><rect x="1" y="1" width="838" height="198" rx="12"/></clipPath>
-<rect x=".5" y=".5" width="839" height="199" rx="12" fill="#10151d" stroke="#30363d"/>
-<g clip-path="url(#c)">
-<g class="sky" fill="none" stroke="#262c36" stroke-width="2"><path d="M0 14h54M8 14v-5h9v-5h16v5h11v5" transform="translate(620 60)"/><path d="M0 14h54M8 14v-5h9v-5h16v5h11v5" transform="translate(860 38)"/><path d="M0 14h54M8 14v-5h9v-5h16v5h11v5" transform="translate(1180 66)"/></g>
-<path d="M0 176.500h840" stroke="#8b949e" stroke-width="1.500"/><path d="M40 184h9M118 189h5M205 185h12M330 190h6M402 186h9M520 189h11M611 185h5M700 190h9M790 186h7" stroke="#30363d" stroke-width="2"/>
-<g class="run"><path transform="translate(0 141)" d="M9 0h6v3h-6zM9 3h6v3h-6zM21 3h3v3h-3zM0 6h3v3h-3zM9 6h6v3h-6zM21 6h3v3h-3zM0 9h3v3h-3zM9 9h6v3h-6zM21 9h3v3h-3zM0 12h3v3h-3zM9 12h6v3h-6zM21 12h3v3h-3zM0 15h3v3h-3zM9 15h15v3h-15zM0 18h15v3h-15zM9 21h6v3h-6zM9 24h6v3h-6zM9 27h6v3h-6zM9 30h6v3h-6zM9 33h6v3h-6z" fill="#8b949e"/></g>
-<g transform="translate(418 127.6)"><g class="jump" fill="#e6edf3"><path d="M26.4 0.0h19.2v2.4h-19.2zM24.0 2.4h24.0v2.4h-24.0zM24.0 4.8h4.8v2.4h-4.8zM31.2 4.8h16.8v2.4h-16.8zM24.0 7.199999999999999h24.0v2.4h-24.0zM24.0 9.6h24.0v2.4h-24.0zM24.0 12.0h12.0v2.4h-12.0zM24.0 14.399999999999999h21.599999999999998v2.4h-21.599999999999998zM0.0 16.8h2.4v2.4h-2.4zM21.599999999999998 16.8h12.0v2.4h-12.0zM0.0 19.2h2.4v2.4h-2.4zM16.8 19.2h16.8v2.4h-16.8zM0.0 21.599999999999998h4.8v2.4h-4.8zM14.399999999999999 21.599999999999998h21.599999999999998v2.4h-21.599999999999998zM0.0 24.0h7.199999999999999v2.4h-7.199999999999999zM12.0 24.0h19.2v2.4h-19.2zM33.6 24.0h2.4v2.4h-2.4zM0.0 26.4h31.2v2.4h-31.2zM0.0 28.799999999999997h31.2v2.4h-31.2zM2.4 31.2h26.4v2.4h-26.4zM4.8 33.6h21.599999999999998v2.4h-21.599999999999998zM7.199999999999999 36.0h16.8v2.4h-16.8zM9.6 38.4h14.399999999999999v2.4h-14.399999999999999z"/><path class="a" d="M12.0 40.8h7.199999999999999v2.4h-7.199999999999999zM21.599999999999998 40.8h4.8v2.4h-4.8zM12.0 43.199999999999996h4.8v2.4h-4.8zM24.0 43.199999999999996h4.8v2.4h-4.8zM12.0 45.6h2.4v2.4h-2.4zM12.0 48.0h4.8v2.4h-4.8z"/><path class="b" d="M12.0 40.8h7.199999999999999v2.4h-7.199999999999999zM21.599999999999998 40.8h4.8v2.4h-4.8zM14.399999999999999 43.199999999999996h4.8v2.4h-4.8zM24.0 43.199999999999996h2.4v2.4h-2.4zM24.0 45.6h2.4v2.4h-2.4zM24.0 48.0h4.8v2.4h-4.8z"/></g></g>
-</g>
-<text x="32" y="62" font-size="38" font-weight="700" fill="#e6edf3">Asutosh Maharana</text>
-<text x="32" y="95" font-size="21" fill="#8b949e">Developer at SDSLabs, IIT Roorkee</text>
-<text x="808" y="58" font-size="20" text-anchor="end" fill="#8b949e" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">AMX</text>
+<path d="M0 103.500h840" stroke="#30363d" stroke-width="1.500"/>
+<path class="cactus" d="M7.800000000000001 72.8h5.2v2.6h-5.2zM7.800000000000001 75.4h5.2v2.6h-5.2zM18.2 75.4h2.6v2.6h-2.6zM0.0 78.0h2.6v2.6h-2.6zM7.800000000000001 78.0h5.2v2.6h-5.2zM18.2 78.0h2.6v2.6h-2.6zM0.0 80.60000000000001h2.6v2.6h-2.6zM7.800000000000001 80.60000000000001h5.2v2.6h-5.2zM18.2 80.60000000000001h2.6v2.6h-2.6zM0.0 83.2h2.6v2.6h-2.6zM7.800000000000001 83.2h5.2v2.6h-5.2zM18.2 83.2h2.6v2.6h-2.6zM0.0 85.8h2.6v2.6h-2.6zM7.800000000000001 85.8h13.0v2.6h-13.0zM0.0 88.4h13.0v2.6h-13.0zM7.800000000000001 91.0h5.2v2.6h-5.2zM7.800000000000001 93.60000000000001h5.2v2.6h-5.2zM7.800000000000001 96.2h5.2v2.6h-5.2zM7.800000000000001 98.8h5.2v2.6h-5.2zM7.800000000000001 101.4h5.2v2.6h-5.2z" fill="#8b949e"/>
+<g transform="translate(96 54)"><g class="jump" fill="#e6edf3"><path d="M26.4 0.0h19.2v2.4h-19.2zM24.0 2.4h24.0v2.4h-24.0zM24.0 4.8h4.8v2.4h-4.8zM31.2 4.8h16.8v2.4h-16.8zM24.0 7.199999999999999h24.0v2.4h-24.0zM24.0 9.6h24.0v2.4h-24.0zM24.0 12.0h12.0v2.4h-12.0zM24.0 14.399999999999999h21.599999999999998v2.4h-21.599999999999998zM0.0 16.8h2.4v2.4h-2.4zM21.599999999999998 16.8h12.0v2.4h-12.0zM0.0 19.2h2.4v2.4h-2.4zM16.8 19.2h16.8v2.4h-16.8zM0.0 21.599999999999998h4.8v2.4h-4.8zM14.399999999999999 21.599999999999998h21.599999999999998v2.4h-21.599999999999998zM0.0 24.0h7.199999999999999v2.4h-7.199999999999999zM12.0 24.0h19.2v2.4h-19.2zM33.6 24.0h2.4v2.4h-2.4zM0.0 26.4h31.2v2.4h-31.2zM0.0 28.799999999999997h31.2v2.4h-31.2zM2.4 31.2h26.4v2.4h-26.4zM4.8 33.6h21.599999999999998v2.4h-21.599999999999998zM7.199999999999999 36.0h16.8v2.4h-16.8zM9.6 38.4h14.399999999999999v2.4h-14.399999999999999z"/><path class="a" d="M12.0 40.8h7.199999999999999v2.4h-7.199999999999999zM21.599999999999998 40.8h4.8v2.4h-4.8zM12.0 43.199999999999996h4.8v2.4h-4.8zM24.0 43.199999999999996h4.8v2.4h-4.8zM12.0 45.6h2.4v2.4h-2.4zM12.0 48.0h4.8v2.4h-4.8z"/><path class="b" d="M12.0 40.8h7.199999999999999v2.4h-7.199999999999999zM21.599999999999998 40.8h4.8v2.4h-4.8zM14.399999999999999 43.199999999999996h4.8v2.4h-4.8zM24.0 43.199999999999996h2.4v2.4h-2.4zM24.0 45.6h2.4v2.4h-2.4zM24.0 48.0h4.8v2.4h-4.8z"/></g></g>
 </svg>
