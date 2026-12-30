@@ -42,7 +42,7 @@ def pixels(rows, size, top=0):
     return out
 
 
-def header(c):
+def dino(c):
     # The cactus crosses in 3.4 s of a 5.2 s loop. The jump is a true parabola centred on the moment it passes.
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="108" viewBox="-5 0 850 108" role="img" aria-label="A dinosaur jumping over a cactus">
 <style>
@@ -80,6 +80,6 @@ def card(c, colour, name, line, icon):
 
 
 for theme, c in THEMES.items():
-    open(f"assets/header-{theme}.svg", "w").write(header(c))
+    open(f"assets/dino-{theme}.svg", "w").write(dino(c))
     for key, (colour, name, line, icon) in ICONS.items():
         open(f"assets/{key}-{theme}.svg", "w").write(card(c, colour, name, line, icon))
